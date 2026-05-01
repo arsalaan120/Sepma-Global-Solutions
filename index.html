@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEPMA GLOBAL SOLUTIONS | Making Hiring Easy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SEPMA GLOBAL SOLUTIONS</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="technologies.html">Tech Stack</a>
+            <a href="case-studies.html">Clients</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="filter-container">
+        <span class="filter-label">I am a:</span>
+        <button id="btn-company" class="filter-btn active" onclick="showSection('company')">Company</button>
+        <button id="btn-employee" class="filter-btn" onclick="showSection('employee')">Job Seeker</button>
+    </div>
+
+    <div id="company-view">
+        
+        <section class="section intro-rich" style="background-color: #fff; border-bottom: 2px solid #ccc; padding: 40px 10%;">
+            <h2 class="section-title" style="margin-bottom: 10px;">Making Hiring Easy</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #555; max-width: 900px; margin: 0 auto; text-align: left;">
+                SEPMA GLOBAL SOLUTIONS was established with a simple goal — to make hiring easier and more effective for businesses. We understand that finding the right candidate at the right time can be challenging, especially in the fast-moving IT industry. With a strong interest in recruitment and talent solutions, we started this company to bridge the gap between skilled professionals and organizations looking for the right talent. Our focus is to provide reliable and timely hiring support to help businesses grow.
+            </p>
+        </section>
+
+        <section class="hero">
+            <h1>Helping Businesses Find the Right IT Talent</h1>
+            <p>Reliable Recruitment Solutions for Your Growth</p>
+            <div class="cta-buttons">
+                <a href="hire.html" class="btn">Hire IT Talent</a>
+                <a href="contact.html" class="btn secondary">Get in Touch 💬</a>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <h2 class="section-title">Our IT Recruitment Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>IT Contract Staffing</h3>
+                    <p>Providing developers on a contract basis for short-term and long-term projects.</p>
+                </div>
+                <div class="card">
+                    <h3>Permanent Hiring</h3>
+                    <p>Full-time recruitment solutions to help you find the perfect long-term fit for your team.</p>
+                </div>
+                <div class="card">
+                    <h3>Talent Sourcing</h3>
+                    <p>Access to a strong network of IT professionals screened to match your technical needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <h2 class="section-title">Industries We Serve</h2>
+            <div class="grid">
+                <div class="card-small">Banking & Finance</div>
+                <div class="card-small">Healthcare</div>
+                <div class="card-small">E-commerce</div>
+                <div class="card-small">FinTech</div>
+            </div>
+        </section>
+    </div>
+
+    <div id="employee-view" style="display:none;">
+        <section class="hero">
+            <h1>Find Your Next Big IT Role</h1>
+            <p>Your gateway to the best IT career opportunities.</p>
+            <div class="cta-buttons">
+                <a href="apply.html" class="btn">Career / Apply Now</a>
+                <a href="contact.html" class="btn secondary">Get in Touch 💬</a>
+            </div>
+        </section>
+    </div>
+
+    <footer style="margin-top: 50px; padding: 20px; background: #0E3530; color: #DFBD69; text-align: center;">
+        <p>&copy; 2026 SEPMA GLOBAL SOLUTIONS | All Rights Reserved</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">
+            <a href="legal.html" style="color: #DFBD69; text-decoration: none;">Privacy Policy | Terms & Conditions</a>
+        </p>
+    </footer>
+
+    <script>
+        function showSection(type) {
+            const companyView = document.getElementById('company-view');
+            const employeeView = document.getElementById('employee-view');
+            const btnCompany = document.getElementById('btn-company');
+            const btnEmployee = document.getElementById('btn-employee');
+
+            if (type === 'company') {
+                companyView.style.display = 'block';
+                employeeView.style.display = 'none';
+                btnCompany.classList.add('active');
+                btnEmployee.classList.remove('active');
+            } else {
+                companyView.style.display = 'none';
+                employeeView.style.display = 'block';
+                btnEmployee.classList.add('active');
+                btnCompany.classList.remove('active');
+            }
+        }
+    </script>
+
+</body>
+</html>
